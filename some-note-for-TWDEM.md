@@ -7,6 +7,8 @@ DNS recorder/ management (whois on godaddy)
 
 ### tools
 blogger : theme RWD 
+for mobile/ for desktop
+
 git (static pages backup), 入手使用教學
 gitbook(出版品) 
 
